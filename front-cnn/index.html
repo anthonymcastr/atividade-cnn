@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<title>Monte o PC com IA</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🖥️ Complete o Computador com IA</h1>
+
+    <h2 id="score">
+        Pontuação: 0
+    </h2>
+
+    <div id="slots">
+
+        <div class="slot" data-target="gpu">
+            GPU
+        </div>
+
+        <div class="slot" data-target="memory">
+            MEMORY
+        </div>
+
+        <div class="slot" data-target="ssd">
+            SSD
+        </div>
+
+        <div class="slot" data-target="fonte">
+            FONTE
+        </div>
+
+        <div class="slot" data-target="motherboard">
+            MOTHERBOARD
+        </div>
+
+        <div class="slot" data-target="watercooler">
+            WATERCOOLER
+        </div>
+
+    </div>
+
+    <hr>
+
+    <h3 id="objetivo">
+        Clique em uma peça para começar
+    </h3>
+
+    <input
+        type="file"
+        id="imagem"
+        accept="image/*"
+    >
+
+    <button id="analisar">
+        Validar Componente
+    </button>
+
+    <div id="resultado"></div>
+
+</div>
+
+<script src="js/componentes.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
